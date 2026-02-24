@@ -1,0 +1,27 @@
+#!/bin/sh
+
+sdkvers=34
+arch=64
+sdk=/Applications/Unity/Hub/Editor/6000.1.17f1/PlaybackEngines/AndroidPlayer/SDK 
+ndk=/Applications/Unity/Hub/Editor/6000.1.17f1/PlaybackEngines/AndroidPlayer/NDK 
+android32bit=armv7a-linux-androideabi
+android64bit=aarch64-linux-android
+android32bitlib=armeabi-v7a
+android64bitlib=arm64-v8a
+android32bitflags="-m32"
+android64bitflags="-m64"
+buildarch=darwin-x86_64
+if [ $arch -eq 64 ] 
+then
+    androidarch=$android64bit
+    androidlib=$android64bitlib
+    androidflags=$android64bitflags
+else
+    androidarch=$android32bit
+    androidlib=$android32bitlib
+    androidflags=$android32bitflags
+fi
+libs=$ndk/toolchains/llvm/prebuilt/$buildarch/sysroot/usr/lib/$androidarch/$sdkvers
+
+eval echo "\$$1"
+

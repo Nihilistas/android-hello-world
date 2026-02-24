@@ -1,0 +1,16 @@
+NOTE: Developing from a Windows machine not implemented here
+
+How to start:
+
+1. rename either the CONFIGME_example_linux_dev_machine or the macos version to CONFIGME
+2. fill out the AndroidManifest.xml.template where you see fields with {}, see ExampleFilledOutAndroidManifest.xml
+3. rename your manifest to be AndroidManifest.xml
+4. run the b script (sh b, bash b, ./b)
+5. install your zipaligned.apk (final apk) with adb or alternatively open the apk with Android Studio using the "File->Profile or Debug APK" option. The 2nd option gives you a debugger UI as well as logging
+6. ???
+7. Probably not profit
+
+
+This is a bare bones example. Input, sound, rendering, etc. I leave to figure out on your own.
+
+Have a good day!
